@@ -1,0 +1,26 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# Laravel
+backend/vendor/
+backend/storage/*.key
+backend/bootstrap/cache/*.php
+
+# C++
+cpp-engine/build/
+*.exe
+*.o
+*.obj
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
